@@ -4,11 +4,14 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
+    "dev:remote": "astro dev --remote",
+    "build": "astro build --remote",
+    "preview": "wrangler pages dev ./dist",
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^12.6.9",
+    "@astrojs/db": "^0.18.0",
     "astro": "^5.13.10"
   }
 }
